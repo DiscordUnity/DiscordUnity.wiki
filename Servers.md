@@ -9,11 +9,20 @@ The servericon is a Texture2D.
 
 # Basic functionality of a server
 
-When you got a DiscordServer object you can edit or delete the server, but you need have the permission todo that.
+When you got a DiscordServer object you can edit or delete the server, but you need to have the permission todo that.
 
 ```
 server.Edit();
 server.ChangeOwner();
 server.Delete();
 server.Leave();
+```
+
+# Advanced functionality
+
+```
+server.GetInvites();
+server.GetOfflineMembers(filter, limit);
+StartCoroutine(server.GetIcon());
+StartCoroutine(server.GetSplash());
 ```
