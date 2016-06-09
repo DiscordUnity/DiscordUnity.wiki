@@ -12,8 +12,8 @@ The servericon is a Texture2D.
 When you got a DiscordServer object you can edit or delete the server, but you need to have the permission todo that.
 
 ```
-server.Edit();
-server.ChangeOwner();
+server.Edit(servername, region, verificationLevel, afkchannel, timeout, icon, splash);
+server.ChangeOwner(newOwner);
 server.Delete();
 server.Leave();
 ```
