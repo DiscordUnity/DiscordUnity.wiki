@@ -1,0 +1,19 @@
+# Creating a server
+
+To create a server you need the client, a servername, region and a servericon is optional.
+
+You can get the regions the from misc. functions.
+The servericon is a Texture2D.
+
+`client.CreateServer(servername, region, icon);`
+
+# Basic functionality of a server
+
+When you got a DiscordServer object you can edit or delete the server, but you need have the permission todo that.
+
+```
+server.Edit();
+server.ChangeOwner();
+server.Delete();
+server.Leave();
+```
