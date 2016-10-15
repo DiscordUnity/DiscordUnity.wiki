@@ -56,3 +56,6 @@ void Update()
 }
 ```
 
+##Help:
+If you are still unsure on how DiscordUnity works, make sure you pop into the DiscordUnity channel on discord, and we will be happy to help: https://discord.gg/TP7syAT
+
